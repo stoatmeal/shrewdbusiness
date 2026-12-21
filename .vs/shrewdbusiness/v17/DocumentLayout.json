@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\assets\\scripts\\chest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\assets\\scripts\\npcdialogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npcdialogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|c:\\users\\sneez\\onedrive\\documents\\github\\mcminigame\\shrewdbusiness\\assets\\scripts\\titlescreenmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\titlescreenmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|c:\\users\\sneez\\onedrive\\documents\\github\\mcminigame\\shrewdbusiness\\assets\\scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\assets\\scripts\\keyminigamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\keyminigamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\assets\\scripts\\minigameexit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\minigameexit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\assets\\scripts\\minigamekey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\minigamekey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\assets\\scripts\\minigamewall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\minigamewall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163573A8-CF20-CEDD-B9AC-7CCBD488D773}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TitleScreenManager.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\TitleScreenManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TitleScreenManager.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\TitleScreenManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TitleScreenManager.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAmwEUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T21:49:09.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MinigameExit.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\MinigameExit.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MinigameExit.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\MinigameExit.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MinigameExit.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:45:01.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MinigameKey.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\MinigameKey.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MinigameKey.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\MinigameKey.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MinigameKey.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:44:33.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MinigameWall.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\MinigameWall.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MinigameWall.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\MinigameWall.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MinigameWall.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:44:18.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NPCDialogue.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\NPCDialogue.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NPCDialogue.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\NPCDialogue.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NPCDialogue.cs",
+              "ViewState": "AQIAACUBAAAAAAAAAAAuwEgBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T18:40:41.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Chest.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\Chest.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Chest.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\Chest.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Chest.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAowFsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T20:56:32.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KeyMinigameManager.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\KeyMinigameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\KeyMinigameManager.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\KeyMinigameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\KeyMinigameManager.cs",
+              "ViewState": "AQIAAPUAAAAAAAAAAAAuwBgBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:45:22.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerInventory.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\PlayerInventory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerInventory.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\PlayerInventory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerInventory.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAmwEAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T19:17:07.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\sneez\\OneDrive\\Documents\\GitHub\\mcminigame\\shrewdbusiness\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:42:17.548Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
