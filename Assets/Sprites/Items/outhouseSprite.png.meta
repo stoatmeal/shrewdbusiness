@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d7f0c5a1156086f4dac191f63b858631
+guid: 0e2ed746b85de0949b6b0c1508b66168
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -824851324282441652
-    second: pngtree-mystical-red-potion-a-magical-elixir-in-glass-bottle-png-image_15549800_0
+      213: -7684141939108046275
+    second: outhouseSprite_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: pngtree-mystical-red-potion-a-magical-elixir-in-glass-bottle-png-image_15549800_0
+      name: outhouseSprite_0
       rect:
         serializedVersion: 2
-        x: 93
-        y: 15
-        width: 177
-        height: 332
+        x: 14
+        y: 12
+        width: 280
+        height: 281
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c4072af371a8d84f0800000000000000
-      internalID: -824851324282441652
+      spriteID: d3a98c36e917c5590800000000000000
+      internalID: -7684141939108046275
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      pngtree-mystical-red-potion-a-magical-elixir-in-glass-bottle-png-image_15549800_0: -824851324282441652
+      outhouseSprite_0: -7684141939108046275
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

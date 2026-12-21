@@ -5,19 +5,13 @@ using TMPro;
 
 public class Chest : MonoBehaviour
 {
-    [Header("Sprite Swap (Optional)")]
-    public SpriteRenderer spotSpriteRenderer; // Drag this object's SpriteRenderer here (optional)
-    public Sprite openedSprite;               // Drag an "opened chest/door" sprite here (optional)
-
-    [Header("Textbox UI")]
-    public GameObject dialoguePanel;          // Drag your existing TextBox here
-    public Image portraitImage;               // Drag your existing PortraitImage here
-    public TextMeshProUGUI dialogueText;      // Drag your existing DialogueText here
+    public GameObject dialoguePanel;
+    public Image portraitImage;
+    public TextMeshProUGUI dialogueText;
     public float typingSpeed = 0.04f;
 
-    [Header("Messages")]
-    public string lockedMessage = "(It's locked tightly. You need a key.)";
-    public string unlockedMessage = "(You used the key and found a potion!)";
+    public string lockedMessage;
+    public string unlockedMessage;
 
     private bool isPlayerNear = false;
     private bool hasBeenOpened = false;
@@ -32,7 +26,6 @@ public class Chest : MonoBehaviour
 
     void Update()
     {
-        // 1. Handle advancing or closing the textbox
         if (isShowingMessage)
         {
             if (Input.GetKeyDown(KeyCode.E))
@@ -51,7 +44,6 @@ public class Chest : MonoBehaviour
             return;
         }
 
-        // 2. Interact when pressing E near the spot
         if (isPlayerNear && Input.GetKeyDown(KeyCode.E))
         {
             Interact();
@@ -62,16 +54,9 @@ public class Chest : MonoBehaviour
     {
         if (playerInventory != null && playerInventory.HasItem("key"))
         {
-            // Swap "key" for "potion" (automatically hides the top-right key HUD icon)
             playerInventory.RemoveItem("key");
             playerInventory.AddItem("potion");
             hasBeenOpened = true;
-
-            // Change sprite to opened version if assigned
-            if (spotSpriteRenderer != null && openedSprite != null)
-            {
-                spotSpriteRenderer.sprite = openedSprite;
-            }
 
             ShowMessageBox(unlockedMessage);
         }

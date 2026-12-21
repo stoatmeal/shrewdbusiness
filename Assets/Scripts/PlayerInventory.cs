@@ -1,15 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UI; // Required for UI Image
+using UnityEngine.UI; 
 
 public class PlayerInventory : MonoBehaviour
 {
-    [Header("HUD Icon Settings")]
-    public Image itemHUDIcon;      // Drag your top-right KeyHUDIcon UI object here
-    public Sprite keySprite;       // Drag your Key sprite asset here
-    public Sprite potionSprite;    // Drag your Potion sprite asset here
+    public Image itemHUDIcon;
+    public Sprite keySprite;
+    public Sprite potionSprite;
 
-    // List of item names the player currently holds (e.g., "key", "potion")
     public List<string> items = new List<string>();
 
     void Start()
@@ -42,7 +40,6 @@ public class PlayerInventory : MonoBehaviour
         return items.Contains(itemName.ToLower());
     }
 
-    // Automatically swaps the top-right icon based on what item you hold
     public void UpdateHUD()
     {
         if (itemHUDIcon == null) return;

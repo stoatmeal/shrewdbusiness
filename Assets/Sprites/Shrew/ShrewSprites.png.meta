@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: bf6589b6e162e12448605a3bbfa82a28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -678534155604548318
+    second: ShrewSprites_0
+  - first:
+      213: 3840949423171957702
+    second: ShrewSprites_1
+  - first:
+      213: -69259668742327134
+    second: ShrewSprites_2
+  - first:
+      213: 5822720342593342913
+    second: ShrewSprites_3
+  - first:
+      213: 4288409868964881472
+    second: ShrewSprites_4
+  - first:
+      213: -3515178347858688936
+    second: ShrewSprites_5
+  - first:
+      213: 6956650032613835963
+    second: ShrewSprites_6
+  - first:
+      213: 1443924312588470256
+    second: ShrewSprites_7
+  - first:
+      213: -8043917902173647581
+    second: ShrewSprites_8
+  - first:
+      213: -8218223971529156722
+    second: ShrewSprites_9
+  - first:
+      213: 116874412746666939
+    second: ShrewSprites_10
+  - first:
+      213: -9002284624770549748
+    second: ShrewSprites_11
+  - first:
+      213: -1157447775426865120
+    second: ShrewSprites_12
+  - first:
+      213: -480141596061835252
+    second: ShrewSprites_13
+  - first:
+      213: 2478324630228454135
+    second: ShrewSprites_14
+  - first:
+      213: -2687541687619014520
+    second: ShrewSprites_15
+  - first:
+      213: 8622784708934269417
+    second: ShrewSprites_16
+  - first:
+      213: -8323703079342166912
+    second: ShrewSprites_17
+  - first:
+      213: 5164012199771108788
+    second: ShrewSprites_18
+  - first:
+      213: 4743323749925153622
+    second: ShrewSprites_19
+  - first:
+      213: 5819347729959746660
+    second: ShrewSprites_20
+  - first:
+      213: 7180677449763177396
+    second: ShrewSprites_21
+  - first:
+      213: 1883754910947849412
+    second: ShrewSprites_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShrewSprites_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2919
+        width: 636
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225a83fc7cc5596f0800000000000000
+      internalID: -678534155604548318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_1
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 3360
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3f760762bcd4530800000000000000
+      internalID: 3840949423171957702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_2
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 3341
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a43a5fb2b0f90ff0800000000000000
+      internalID: -69259668742327134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_3
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 2919
+        width: 725
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd87be2d457ec050800000000000000
+      internalID: 5822720342593342913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_4
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 2919
+        width: 638
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0446eea0e0e738b30800000000000000
+      internalID: 4288409868964881472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_5
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 2919
+        width: 636
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8540db5bae3973fc0800000000000000
+      internalID: -3515178347858688936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1887
+        width: 690
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb448a4c85cfa8060800000000000000
+      internalID: 6956650032613835963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_7
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1902
+        width: 690
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7c2661389d90410800000000000000
+      internalID: 1443924312588470256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_8
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 2328
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dc88659434e5090800000000000000
+      internalID: -8043917902173647581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_9
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 2329
+        width: 18
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87976407d003fd80800000000000000
+      internalID: -8218223971529156722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_10
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1908
+        width: 727
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3f81fb8a83f9100800000000000000
+      internalID: 116874412746666939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_11
+      rect:
+        serializedVersion: 2
+        x: 2491
+        y: 1921
+        width: 636
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08379574d5711380800000000000000
+      internalID: -9002284624770549748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_12
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 2308
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0289d93716befefe0800000000000000
+      internalID: -1157447775426865120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_13
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 2309
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0068d423c13659f0800000000000000
+      internalID: -480141596061835252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_14
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1341
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa4ed6de17c46220800000000000000
+      internalID: 2478324630228454135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_15
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 938
+        width: 636
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8803a66031fe3bad0800000000000000
+      internalID: -2687541687619014520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_16
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 934
+        width: 671
+        height: 880
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e972bed1094aa770800000000000000
+      internalID: 8622784708934269417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_17
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1313
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c2cf376244c7c80800000000000000
+      internalID: -8323703079342166912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_18
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 106
+        width: 459
+        height: 741
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5f32f4cb14aa740800000000000000
+      internalID: 5164012199771108788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_19
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 101
+        width: 459
+        height: 741
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b66f0c1dba3d140800000000000000
+      internalID: 4743323749925153622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_20
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 112
+        width: 512
+        height: 745
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cf9bc9de972c050800000000000000
+      internalID: 5819347729959746660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_21
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 108
+        width: 549
+        height: 745
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3cacf7814e6a360800000000000000
+      internalID: 7180677449763177396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShrewSprites_22
+      rect:
+        serializedVersion: 2
+        x: 2632
+        y: 88
+        width: 539
+        height: 741
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4b1f66c11742a10800000000000000
+      internalID: 1883754910947849412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ShrewSprites_0: -678534155604548318
+      ShrewSprites_1: 3840949423171957702
+      ShrewSprites_10: 116874412746666939
+      ShrewSprites_11: -9002284624770549748
+      ShrewSprites_12: -1157447775426865120
+      ShrewSprites_13: -480141596061835252
+      ShrewSprites_14: 2478324630228454135
+      ShrewSprites_15: -2687541687619014520
+      ShrewSprites_16: 8622784708934269417
+      ShrewSprites_17: -8323703079342166912
+      ShrewSprites_18: 5164012199771108788
+      ShrewSprites_19: 4743323749925153622
+      ShrewSprites_2: -69259668742327134
+      ShrewSprites_20: 5819347729959746660
+      ShrewSprites_21: 7180677449763177396
+      ShrewSprites_22: 1883754910947849412
+      ShrewSprites_3: 5822720342593342913
+      ShrewSprites_4: 4288409868964881472
+      ShrewSprites_5: -3515178347858688936
+      ShrewSprites_6: 6956650032613835963
+      ShrewSprites_7: 1443924312588470256
+      ShrewSprites_8: -8043917902173647581
+      ShrewSprites_9: -8218223971529156722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

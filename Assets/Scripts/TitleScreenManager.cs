@@ -1,14 +1,12 @@
 using UnityEngine;
-using UnityEngine.SceneManagement; // Required to reset the scene cleanly
-
+using UnityEngine.SceneManagement;
 public class TitleScreenManager : MonoBehaviour
 {
-    [Header("Scene Buckets")]
-    public GameObject titleScreenPanel;     // TitleBG
-    public GameObject controlsPanel;          // ControlScreen
-    public GameObject endScreenPanel;         // Drag your new EndScreen panel here
-    public GameObject gameplayWorld;          // MainGame
-    public GameObject[] gameplayHUDObjects;   // HUDStuff
+    public GameObject titleScreenPanel;
+    public GameObject controlsPanel;
+    public GameObject endScreenPanel;
+    public GameObject gameplayWorld;
+    public GameObject[] gameplayHUDObjects;
 
     void Awake()
     {
@@ -53,7 +51,6 @@ public class TitleScreenManager : MonoBehaviour
 
     public void ReturnToTitle()
     {
-        // Reloads the current scene so player position, inventory, chest, and NPC reset cleanly
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 

@@ -7,46 +7,40 @@ using TMPro;
 public struct DialogueLine
 {
     public string speakerName;
-    public Sprite portrait;     // Assign any expression/character sprite for this specific line
-    public bool isRightSide;    // Unchecked = Left side, Checked = Right side
+    public Sprite portrait;
+    public bool isRightSide;
     [TextArea(2, 5)] public string sentence;
 }
 
 public class NPCDialogue : MonoBehaviour
 {
-    [Header("UI References")]
     public GameObject dialoguePanel;
     public TextMeshProUGUI nameText;
-    public Image portraitImage;
+    public Image leftPortraitImage;
+    public Image rightPortraitImage;
     public TextMeshProUGUI dialogueText;
+    public bool flipSpriteOnRight = false;
 
-    [Header("Portrait Position Settings")]
-    public RectTransform leftPortraitPos;   // Empty UI object on the left of TextBox
-    public RectTransform rightPortraitPos;  // Empty UI object on the right of TextBox
-    public bool flipSpriteOnRight = false;  // Check if the right speaker needs to be mirrored
+    public RectTransform leftPortraitPos;
+    public RectTransform rightPortraitPos;
 
-    [Header("Speech Bubble Settings")]
     public GameObject speechBubble;
     public TextMeshPro bubbleText;
-    public string[] bubblePhrases = { "Hey!", "Over here!", "Press E" };
-    public float phraseSwitchInterval = 2f;
-    public float detectionRadius = 3f;
-    public float bobSpeed = 3f;
-    public float bobHeight = 0.08f;
+    public string[] bubblePhrases;
+    public float phraseSwitchInterval;
+    public float detectionRadius;
+    public float bobSpeed;
+    public float bobHeight;
 
-    [Header("Default Dialogue")]
     public DialogueLine[] dialogueLines;
     public DialogueLine[] repeatDialogueLines;
 
-    [Header("Item-Based Dialogue")]
     public DialogueLine[] keyDialogueLines;
     public DialogueLine[] keyRepeatDialogueLines;
     public DialogueLine[] potionDialogueLines;
 
-    [Header("End Game Trigger")]
     public TitleScreenManager titleScreenManager;
 
-    [Header("Typing Settings")]
     public float typingSpeed = 0.04f;
 
     private int currentLineIndex = 0;
@@ -235,41 +229,30 @@ public class NPCDialogue : MonoBehaviour
         DialogueLine currentLine = currentConversation[currentLineIndex];
         nameText.text = currentLine.speakerName;
 
+        if (leftPortraitImage != null) leftPortraitImage.gameObject.SetActive(false);
+        if (rightPortraitImage != null) rightPortraitImage.gameObject.SetActive(false);
+
         if (currentLine.portrait != null)
         {
-            portraitImage.sprite = currentLine.portrait;
-            portraitImage.gameObject.SetActive(true);
-            PositionPortrait(currentLine.isRightSide);
-        }
-        else
-        {
-            portraitImage.gameObject.SetActive(false);
+            if (currentLine.isRightSide && rightPortraitImage != null)
+            {
+                rightPortraitImage.sprite = currentLine.portrait;
+                rightPortraitImage.gameObject.SetActive(true);
+
+                Vector3 scale = rightPortraitImage.rectTransform.localScale;
+                scale.x = flipSpriteOnRight ? -Mathf.Abs(scale.x) : Mathf.Abs(scale.x);
+                rightPortraitImage.rectTransform.localScale = scale;
+            }
+            else if (!currentLine.isRightSide && leftPortraitImage != null)
+            {
+                leftPortraitImage.sprite = currentLine.portrait;
+                leftPortraitImage.gameObject.SetActive(true);
+            }
         }
 
         typingCoroutine = StartCoroutine(TypeLine(currentLine.sentence));
     }
 
-    void PositionPortrait(bool isRight)
-    {
-        if (portraitImage == null) return;
-
-        RectTransform portraitRect = portraitImage.rectTransform;
-
-        // Snap portrait to either the Left or Right marker inside TextBox
-        if (isRight && rightPortraitPos != null)
-        {
-            portraitRect.position = rightPortraitPos.position;
-        }
-        else if (!isRight && leftPortraitPos != null)
-        {
-            portraitRect.position = leftPortraitPos.position;
-        }
-
-        // Optionally mirror the sprite horizontally when on the right side
-        Vector3 scale = portraitRect.localScale;
-        scale.x = (isRight && flipSpriteOnRight) ? -Mathf.Abs(scale.x) : Mathf.Abs(scale.x);
-        portraitRect.localScale = scale;
-    }
 
     IEnumerator TypeLine(string line)
     {

@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 39062789590e9074bb76b4a7aaa06227
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8538328367183435984
+    second: MatteoSprites_0
+  - first:
+      213: 3895298921222973042
+    second: MatteoSprites_1
+  - first:
+      213: -3417606097971869946
+    second: MatteoSprites_2
+  - first:
+      213: -1118892110756077839
+    second: MatteoSprites_3
+  - first:
+      213: -693449468054252534
+    second: MatteoSprites_4
+  - first:
+      213: -7486767456265013201
+    second: MatteoSprites_5
+  - first:
+      213: 3624004428148984965
+    second: MatteoSprites_6
+  - first:
+      213: 5635946403089804550
+    second: MatteoSprites_7
+  - first:
+      213: 211526966940267702
+    second: MatteoSprites_8
+  - first:
+      213: 3301699318733567752
+    second: MatteoSprites_9
+  - first:
+      213: 8894166929599801077
+    second: MatteoSprites_10
+  - first:
+      213: 7433949026571311836
+    second: MatteoSprites_11
+  - first:
+      213: 7243288460036558541
+    second: MatteoSprites_12
+  - first:
+      213: -4425234251428863257
+    second: MatteoSprites_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MatteoSprites_0
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 3536
+        width: 614
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037e36a8693c18980800000000000000
+      internalID: -8538328367183435984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_1
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 3509
+        width: 615
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276257d0bb1ee0630800000000000000
+      internalID: 3895298921222973042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_2
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 3521
+        width: 615
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6078d247c593290d0800000000000000
+      internalID: -3417606097971869946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_3
+      rect:
+        serializedVersion: 2
+        x: 2578
+        y: 3500
+        width: 534
+        height: 858
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe956cad85e870f0800000000000000
+      internalID: -1118892110756077839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_4
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 2483
+        width: 534
+        height: 858
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0451f2026f5066f0800000000000000
+      internalID: -693449468054252534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_5
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 2459
+        width: 512
+        height: 864
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f287e554aa8a91890800000000000000
+      internalID: -7486767456265013201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_6
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 2430
+        width: 872
+        height: 929
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c434c93dc0b4230800000000000000
+      internalID: 3624004428148984965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_7
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1418
+        width: 615
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dee41a467e63e40800000000000000
+      internalID: 5635946403089804550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_8
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1429
+        width: 623
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4f3ecd7ae7fe200800000000000000
+      internalID: 211526966940267702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_9
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 1451
+        width: 623
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8077348890ef1dd20800000000000000
+      internalID: 3301699318733567752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_10
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 1370
+        width: 684
+        height: 963
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6a2dbf2bd6e6b70800000000000000
+      internalID: 8894166929599801077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_11
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 233
+        width: 696
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdad42fb041ba2760800000000000000
+      internalID: 7433949026571311836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_12
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 259
+        width: 667
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce4a225a74558460800000000000000
+      internalID: 7243288460036558541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MatteoSprites_13
+      rect:
+        serializedVersion: 2
+        x: 2534
+        y: 139
+        width: 642
+        height: 907
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2e0bbe4e86692c0800000000000000
+      internalID: -4425234251428863257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MatteoSprites_0: -8538328367183435984
+      MatteoSprites_1: 3895298921222973042
+      MatteoSprites_10: 8894166929599801077
+      MatteoSprites_11: 7433949026571311836
+      MatteoSprites_12: 7243288460036558541
+      MatteoSprites_13: -4425234251428863257
+      MatteoSprites_2: -3417606097971869946
+      MatteoSprites_3: -1118892110756077839
+      MatteoSprites_4: -693449468054252534
+      MatteoSprites_5: -7486767456265013201
+      MatteoSprites_6: 3624004428148984965
+      MatteoSprites_7: 5635946403089804550
+      MatteoSprites_8: 211526966940267702
+      MatteoSprites_9: 3301699318733567752
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
